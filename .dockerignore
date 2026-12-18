@@ -1,3 +1,6 @@
-*
-!public
-!nginx.conf
+node_modules
+.next
+out
+.git
+.env
+.env*.local

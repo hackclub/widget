@@ -20,4 +20,4 @@ cd ../widget-platform && bun install && bun run dev
 
 ## Data
 
-The project data is still in the Orchard Postgres database `widget-primary` (project "Widget", org YSWS). It was not deleted when the site went static.
+The project data is still in the Orchard Postgres database `widget-primary` (project "Widget", org YSWS). It was not deleted when the site went static. The live site is the original page exported statically, with the platform tab showing a closed notice.
